@@ -1,0 +1,26 @@
+# PION example: a small graph-like config
+
+graph:
+    name = "Biology Map"
+    version = 1
+    published = False
+    owner = None
+
+nodes:
+    - id = 1
+      key = "cell-biology"
+      title = "Cell biology"
+      tags:
+          - "science"
+          - "intro"
+
+    - id = 2
+      key = "dna"
+      title = "DNA"
+      tags:
+          - "science"
+
+links:
+    - from = "dna"
+      to = "cell-biology"
+      label = "belongs to"

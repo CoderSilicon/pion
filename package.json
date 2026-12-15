@@ -1,0 +1,42 @@
+{
+  "name": "pion-dsl",
+  "version": "0.1.0",
+  "description": "PION (.pion) indentation-based DSL toolchain: parser, formatter, and transpiler (JSON/YAML) with CLI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "pion": "./src/cli/main.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli/main.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "docs",
+    "examples",
+    "README.md"
+  ],
+  "scripts": {
+    "pion": "node --experimental-strip-types ./src/cli/main.ts",
+    "test": "node --experimental-strip-types --test ./tests/pion.test.ts",
+    "check": "node --experimental-strip-types ./src/cli/main.ts ./examples/sample.pion --check",
+    "transpile:json": "node --experimental-strip-types ./src/cli/main.ts ./examples/sample.pion --to-json",
+    "transpile:yaml": "node --experimental-strip-types ./src/cli/main.ts ./examples/sample.pion --to-yaml",
+    "format": "node --experimental-strip-types ./src/cli/main.ts ./examples/sample.pion --format"
+  },
+  "keywords": [
+    "pion",
+    "dsl",
+    "parser",
+    "transpiler",
+    "cli",
+    "config",
+    "json",
+    "yaml"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
