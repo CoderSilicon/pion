@@ -1,7 +1,7 @@
 # PION
 
-PION (**Pythonic Indent Object Notation**) is a small, indentation-based DSL for structured data.
-It is designed to be readable like a config file, but strict enough to parse, format, and transpile reliably.
+PION (**Pythonic Indent Object Notation**) is a small, indentation-based data format for structured data which was inspired by concepts of **lists** and **dictionaries** in `Python`.
+It is designed to be readable like a config file, but strict enough to parse, format, and transpile reliably. This was initally, an integral part of **one my projects**; [Fleuris](https://fleuris3.vercel.app), where it is now used to store data of mind-maps, which was earlier done JSON. The reason to make this format indent-based was out of **curiosity and frustration** with JSON when data is huge; Curly braces, make it organisable but of *a hell to read*. & I just thought to fix, *by making my own* :D.
 
 This folder contains the PION toolchain:
 
